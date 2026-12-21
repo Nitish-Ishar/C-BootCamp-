@@ -1,0 +1,42 @@
+#include<stdio.h>
+void calculator(int x , int y,char operator[]){
+if (operator=="ADD"){
+    int sum = x + y;
+    printf("Sum=%d",sum);
+}
+else if (operator=="DIFF")
+{
+   int sub = x-y;
+   printf("Difference=%d",sub);
+
+}
+else if (operator=="PROD")
+{
+    int mul = x * y;
+   printf("Multiplication=%d",mul);
+}
+else if (operator=="DIV"){
+int div = x /y;
+printf("%d Divide %d =%d",x,y,div);
+}
+else{
+    printf("Enter valid operator !");
+}
+}
+int main(){
+    int n,x,y;
+    
+    printf("Enter Your choice(1-5)\n");
+    printf("1.ADD\n2.SUB.3.MUL\n4.DIV");
+    scanf("%d",&n);
+    switch (n)
+    {
+    case 1:
+        /* code */
+        calculator()
+        break;
+    
+    default:
+        break;
+    }
+}
