@@ -3,8 +3,10 @@ void calculator(int x , int y,char operator[]){
 if (operator=="ADD"){
     int sum = x + y;
     printf("Sum=%d",sum);
+    
 }
 else if (operator=="DIFF")
+    
 {
    int sub = x-y;
    printf("Difference=%d",sub);
